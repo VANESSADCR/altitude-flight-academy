@@ -1,0 +1,11 @@
+ALTITUDE WEB - ARCHIVOS COMPLETOS
+
+Sube index.html, logo-altitude.png, hero-avion.jpg y los seis JPG adicionales en la raíz del repositorio de GitHub Pages.
+
+Si ya existe index.html en GitHub, abre el archivo > Editar > reemplaza el contenido por index.html de este paquete > Commit changes. Los demás JPG se suben con Add file > Upload files.
+
+Verifica desde la URL pública. Todos los src son relativos y funcionan en GitHub Pages si los archivos están en la misma carpeta.
+
+Microsoft Clarity: busca el comentario en <head> y pega ahí el script oficial; informa y obtén el consentimiento apropiado de quienes naveguen en pruebas antes de medirlos.
+
+Las fotografías de este paquete son imágenes ilustrativas generadas mediante IA, con apariencia fotográfica. No representan instalaciones reales de Altitude.
